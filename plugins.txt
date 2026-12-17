@@ -1,0 +1,7 @@
+# Plugins to install. Delete a line, or put # in front of it, to skip it.
+# Each line is run as: claude <line>
+plugin marketplace add bradautomates/claude-video
+plugin install watch@claude-video
+# For building mobile apps with Expo:
+# plugin marketplace add expo/skills
+# plugin install expo@expo-plugins
